@@ -1,0 +1,110 @@
+
+
+@media (max-width: 768px) {
+   .page1 .page2 .main-stats .page4 .service-main .quote-main .sec-7{
+    padding:40px 20px;
+   }
+.page1 {
+    height: auto;
+    min-height: 100vh;
+  }
+  .description-text{
+    width:100%
+  }
+ /* about section */
+  .page2 {
+    padding: 60px 20px;
+  }
+
+  .about {
+    flex-direction: column;
+    align-items: center;
+    text-align: left; /* yes */
+    gap: 40px;
+
+  }
+
+  .dp-2 {
+    /* width: 100%;
+    height: auto; yes */
+    padding: 10px 0; 
+  }
+
+  .img-div img {
+    width: 100%; /* Image fills the screen width yes*/
+    height: auto;
+  }
+
+  .about:nth-child(odd) {
+   flex-direction: column-reverse; /*yes*/
+ }
+
+  /* room section */
+   .img-box{
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+   }  /* room section */
+
+
+  /* stats section */
+   .main-stats{
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 40px;
+   }
+   
+   .service-main{
+    grid-template-columns: 1fr;
+    gap: 20px;
+   }
+
+   .img-div img{
+    width: 100%;
+   }
+
+   /* quote-section */
+
+   .quote-main{
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+   }
+
+   .quote-sep{
+    width: 70%; 
+   }
+
+ /* footer */
+   .sec-7 {
+    flex-direction: column;
+    /* gap: 40px; */
+    align-items: flex-start;
+   
+    /* padding-left: 30px; */
+  }
+ .about-footer{
+     /* width: 80%; */
+     padding-left: 0px;
+ }
+  .quick-links {
+     /* width: 90%; */
+    /* flex-wrap: wrap; */
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    align-items: center;
+  }
+  .seperate-quick-container{
+    display: flex;
+    align-items: left;
+    width: 40%;
+    /* align-items: center; */
+  }
+
+
+
+}
+
